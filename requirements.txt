@@ -1,0 +1,4 @@
+pandas
+scikit-learn
+PySide6
+nltk
